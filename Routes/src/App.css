@@ -1,0 +1,12 @@
+
+
+button{
+  font-size: 30px;
+  font-weight:bold;
+  border-radius: 18px;
+  cursor: pointer;
+}
+button:hover{
+  font-size: 40px;
+  background-color:brown;
+}
