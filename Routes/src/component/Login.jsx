@@ -6,8 +6,7 @@ function Login(){
 
    return (
     <>
-    <h1>Hello world</h1>
-    <Link to="/siginup"><button>Click Me</button></Link>
+    <h1>I am Now in login Page</h1>
     </>
    )
 }
